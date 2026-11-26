@@ -1,0 +1,66 @@
+name: VideoCompressor
+options:
+  bundleIdPrefix: com.jack
+  deploymentTarget:
+    iOS: "18.0"
+  developmentLanguage: en
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "0.2.0"
+    CURRENT_PROJECT_VERSION: "1"
+    DEVELOPMENT_TEAM: B76C5SJDR8
+targets:
+  VideoCompressor:
+    type: application
+    platform: iOS
+    sources:
+      - path: VideoCompressor
+    info:
+      path: VideoCompressor/Resources/Info.plist
+      properties:
+        CFBundleDisplayName: Video Compressor
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+        UISupportedInterfaceOrientations~ipad:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationPortraitUpsideDown
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+        NSPhotoLibraryAddUsageDescription: Video Compressor saves your compressed video to Photos only when you tap Save to Photos.
+        ITSAppUsesNonExemptEncryption: false
+        CFBundleLocalizations:
+          - en
+          - zh-Hans
+          - ja
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.jack.VideoCompressor
+        TARGETED_DEVICE_FAMILY: "1,2"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+  VideoCompressorTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: VideoCompressorTests
+    dependencies:
+      - target: VideoCompressor
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.jack.VideoCompressorTests
+        GENERATE_INFOPLIST_FILE: YES
+schemes:
+  VideoCompressor:
+    build:
+      targets:
+        VideoCompressor: all
+    run:
+      storeKitConfiguration: Configuration/Products.storekit
+    test:
+      targets:
+        - VideoCompressorTests
