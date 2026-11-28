@@ -1,139 +1,2551 @@
 {
   "sourceLanguage" : "en",
   "strings" : {
-    "%@ · %@" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "%@ · %@" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "%@ · %@" } } } },
-    "%@ · %lld × %lld · %lld s" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "%@ · %lld × %lld · %lld 秒" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "%@ · %lld × %lld · %lld 秒" } } } },
-    "%@ → %@" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "%@ → %@" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "%@ → %@" } } } },
-    "%@ → %@ (×%@)" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "%@ → %@（×%@）" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "%@ → %@（×%@）" } } } },
-    "%lld of %lld" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "%lld / %lld" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "%lld / %lld" } } } },
-    "%lld of %lld videos compressed" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "已压缩 %lld / %lld 个视频" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "%lld / %lld 本の動画を圧縮しました" } } } },
-    "%lld videos" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "%lld 个视频" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "%lld 本の動画" } } } },
-    "About %@ · %@" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "约 %@ · %@" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "約 %@ · %@" } } } },
-    "After" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "压缩后" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "圧縮後" } } } },
-    "Audio" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "音频" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "音声" } } } },
-    "Balanced quality, up to 1280 × 720" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "画质均衡，最高 1280 × 720" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "バランス重視、最大 1280 × 720" } } } },
-    "Batch compression for up to 10 videos" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "最多 10 个视频的批量压缩" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "最大10本の動画をまとめて圧縮" } } } },
-    "Batch compression is part of Pro." : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "批量压缩是 Pro 功能。" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "一括圧縮は Pro の機能です。" } } } },
-    "Before" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "压缩前" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "圧縮前" } } } },
-    "Best quality in a smaller HEVC file, up to 1920 × 1080" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "更小的 HEVC 文件，最佳画质，最高 1920 × 1080" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "HEVC で小さく、高画質。最大 1920 × 1080" } } } },
-    "Best value" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "最划算" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "お得" } } } },
-    "Billed monthly" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "按月付费" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "月額課金" } } } },
-    "Billed yearly" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "按年付费" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "年額課金" } } } },
-    "Cancel" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "取消" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "キャンセル" } } } },
-    "Choose Different Videos" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "重新选择视频" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "別の動画を選ぶ" } } } },
-    "Choose a size" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "选择大小" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "サイズを選ぶ" } } } },
-    "Choose from Files" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "从“文件”选择" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "ファイルから選ぶ" } } } },
-    "Choose from Photos" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "从“照片”选择" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "写真から選ぶ" } } } },
-    "Choosing an exact size is part of Pro." : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "指定精确大小是 Pro 功能。" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "サイズの指定は Pro の機能です。" } } } },
-    "Close" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "关闭" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "閉じる" } } } },
-    "Compress" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "压缩" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "圧縮" } } } },
-    "Compress %lld Videos" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "压缩 %lld 个视频" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "%lld 本の動画を圧縮" } } } },
-    "Compress many videos at once" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "一次压缩多个视频" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "複数の動画をまとめて圧縮" } } } },
-    "Compressed Video" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "已压缩的视频" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "圧縮した動画" } } } },
-    "Compressing… %@" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "正在压缩… %@" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "圧縮中… %@" } } } },
-    "Compression always runs on your device. Subscriptions renew automatically until cancelled in your Apple ID settings." : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "压缩始终在你的设备上进行。订阅会自动续订，直至你在 Apple ID 设置中取消。" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "圧縮は常にお使いのデバイス上で行われます。サブスクリプションは、Apple ID の設定で解約するまで自動的に更新されます。" } } } },
-    "Compression failed unexpectedly. Your original video is untouched. Please try again." : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "压缩意外失败。原视频未受影响，请重试。" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "圧縮中に予期しないエラーが発生しました。元の動画は変更されていません。もう一度お試しください。" } } } },
-    "Compression isn't available for this video on this device." : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "此设备无法压缩这个视频。" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "このデバイスではこの動画を圧縮できません。" } } } },
-    "Compression progress" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "压缩进度" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "圧縮の進捗" } } } },
-    "Compression was cancelled. Your original video is untouched." : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "压缩已取消，原视频未受影响。" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "圧縮をキャンセルしました。元の動画は変更されていません。" } } } },
-    "Compression was interrupted because the app left the foreground. Keep the app open and try again. Your original video is untouched." : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "由于应用离开了前台，压缩被中断。请保持应用打开并重试。原视频未受影响。" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "アプリがバックグラウンドに移ったため、圧縮が中断されました。アプリを開いたままもう一度お試しください。元の動画は変更されていません。" } } } },
-    "Custom" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "自定义" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "カスタム" } } } },
-    "Done" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "完成" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "完了" } } } },
-    "Duration" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "时长" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "長さ" } } } },
-    "Email" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "邮件" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "メール" } } } },
-    "Email limit" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "邮件限制" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "メールの上限" } } } },
-    "End" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "结束" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "終了" } } } },
-    "Estimate Accuracy" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "估算准确度" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "見積もりの精度" } } } },
-    "Estimate Accuracy Data" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "估算准确度数据" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "見積もり精度のデータ" } } } },
-    "Expected quality:" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "预期画质：" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "想定画質：" } } } },
-    "Failed" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "失败" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "失敗" } } } },
-    "Fair" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "一般" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "普通" } } } },
-    "Fine-tuning to fit your size…" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "正在微调以符合目标大小…" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "指定サイズに合わせて微調整中…" } } } },
-    "Fit each video under" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "每个视频不超过" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "各動画を次のサイズ以下に" } } } },
-    "Fit under" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "压缩到不超过" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "次のサイズ以下に" } } } },
-    "Fit under any size, like 25 MB for email" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "压缩到任意大小，例如邮件的 25 MB" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "メール用の 25 MB など、好きなサイズに圧縮" } } } },
-    "Fit videos to any size" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "把视频压到任意大小" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "動画を好きなサイズに" } } } },
-    "Format" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "格式" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "形式" } } } },
-    "Free exports left today: %lld of %lld" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "今日剩余免费导出次数：%lld / %lld" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "本日の無料書き出し残り：%lld / %lld" } } } },
-    "Free exports reset tomorrow. Go Pro for unlimited exports." : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "免费次数明天重置。升级 Pro 可无限次导出。" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "無料の回数は明日リセットされます。Pro なら無制限に書き出せます。" } } } },
-    "Go Pro" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "升级 Pro" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "Pro にする" } } } },
-    "Good" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "优" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "良好" } } } },
-    "HDR is kept when using Target size; presets may convert HDR to standard dynamic range." : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "使用“目标大小”会保留 HDR；预设可能会把 HDR 转为标准动态范围。" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "「目標サイズ」では HDR が維持されます。プリセットでは HDR が標準ダイナミックレンジに変換される場合があります。" } } } },
-    "If the video is stored in iCloud, it is being downloaded first." : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "如果视频存储在 iCloud 中，会先下载。" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "動画が iCloud にある場合は、先にダウンロードされます。" } } } },
-    "Included" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "包含" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "あり" } } } },
-    "It was already efficiently compressed. Keep the original or try a smaller preset." : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "它已被高效压缩过。可保留原视频，或尝试更小的预设。" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "すでに十分に圧縮されています。元の動画を保管するか、より小さいプリセットをお試しください。" } } } },
-    "Keep the app open until compression finishes. Longer videos take more time and battery." : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "压缩完成前请保持应用打开。视频越长，耗时和耗电越多。" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "圧縮が終わるまでアプリを開いたままにしてください。長い動画ほど時間とバッテリーを消費します。" } } } },
-    "Length: %@" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "时长：%@" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "長さ：%@" } } } },
-    "Low" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "低" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "低" } } } },
-    "MB" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "MB" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "MB" } } } },
-    "Manage Subscription" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "管理订阅" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "サブスクリプションを管理" } } } },
-    "Messaging" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "聊天" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "メッセージ" } } } },
-    "Mode" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "模式" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "モード" } } } },
-    "More" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "更多" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "その他" } } } },
-    "No exports recorded yet." : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "暂无导出记录。" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "まだ記録がありません。" } } } },
-    "No previous purchases were found." : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "未找到以前的购买记录。" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "以前の購入は見つかりませんでした。" } } } },
-    "None" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "无" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "なし" } } } },
-    "Not enough free storage. About %@ is needed but only %@ is available. Free up space and try again." : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "存储空间不足。大约需要 %@，但只剩 %@。请释放空间后重试。" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "空き容量が足りません。約 %@ 必要ですが、空きは %@ のみです。容量を空けてからもう一度お試しください。" } } } },
-    "Not processed" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "未处理" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "未処理" } } } },
-    "OK" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "好" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "OK" } } } },
-    "One-time purchase" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "一次性购买" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "買い切り" } } } },
-    "Open Settings" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "打开设置" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "設定を開く" } } } },
-    "Original" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "原视频" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "元の動画" } } } },
-    "Photos access is needed to save the video. Allow “Add Photos Only” access in Settings, or use Save to Files instead." : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "保存视频需要“照片”权限。请在设置中允许“仅添加照片”，或改用“存储到文件”。" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "動画を保存するには「写真」へのアクセスが必要です。設定で「写真の追加のみ」を許可するか、「ファイルに保存」をお使いください。" } } } },
-    "Pick a video, choose a size, and share it. Compression happens on your device, and your video is never uploaded." : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "选择视频，选好大小，然后分享。压缩在你的设备上完成，视频不会被上传。" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "動画を選び、サイズを決めて、共有するだけ。圧縮はデバイス上で行われ、動画がアップロードされることはありません。" } } } },
-    "Preparing video…" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "正在准备视频…" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "動画を準備中…" } } } },
-    "Presets" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "预设" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "プリセット" } } } },
-    "Preview of the selected video" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "所选视频的预览" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "選択した動画のプレビュー" } } } },
-    "Prices couldn't be loaded. Check your connection and try again." : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "无法加载价格。请检查网络后重试。" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "価格を読み込めませんでした。接続を確認してもう一度お試しください。" } } } },
-    "Pro" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "Pro" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "Pro" } } } },
-    "Purchases could not be restored. Please try again." : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "无法恢复购买，请重试。" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "購入を復元できませんでした。もう一度お試しください。" } } } },
-    "Recent exports" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "最近的导出" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "最近の書き出し" } } } },
-    "Reset" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "重置" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "リセット" } } } },
-    "Reset Estimate Corrections" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "重置估算修正" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "見積もり補正をリセット" } } } },
-    "Resolution" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "分辨率" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "解像度" } } } },
-    "Restore Purchases" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "恢复购买" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "購入を復元" } } } },
-    "Save to Files" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "存储到“文件”" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "ファイルに保存" } } } },
-    "Save to Photos" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "保存到“照片”" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "写真に保存" } } } },
-    "Saved to Files" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "已存储到“文件”" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "ファイルに保存しました" } } } },
-    "Saved to Photos" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "已保存到“照片”" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "写真に保存しました" } } } },
-    "Select several videos to compress them in one batch (Pro)." : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "一次选择多个视频即可批量压缩（Pro）。" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "複数の動画を選ぶと、まとめて圧縮できます（Pro）。" } } } },
-    "Share" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "分享" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "共有" } } } },
-    "Share Data" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "分享数据" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "データを共有" } } } },
-    "Shrink a video" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "压缩视频" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "動画を小さくする" } } } },
-    "Size" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "大小" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "サイズ" } } } },
-    "Sizes are estimates. The actual file depends on the video's content. Compression runs on this device and never uploads your video." : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "大小仅为估算，实际文件取决于视频内容。压缩在此设备上进行，不会上传你的视频。" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "サイズは目安です。実際のファイルサイズは動画の内容によって変わります。圧縮はこのデバイス上で行われ、動画はアップロードされません。" } } } },
-    "Small and sharp enough for chats, up to 960 × 540" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "适合聊天，小而清晰，最高 960 × 540" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "チャット向けに小さくて見やすい、最大 960 × 540" } } } },
-    "Smallest file, up to 640 × 480" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "文件最小，最高 640 × 480" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "最小サイズ、最大 640 × 480" } } } },
-    "Something went wrong" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "出错了" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "問題が発生しました" } } } },
-    "Start" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "开始" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "開始" } } } },
-    "Target size" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "目标大小" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "目標サイズ" } } } },
-    "Thank you for supporting Video Compressor." : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "感谢你支持视频压缩。" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "動画圧縮をご支援いただきありがとうございます。" } } } },
-    "The app compares each preset's estimated size with the real result and gradually corrects its estimates. Nothing here includes video names, locations, or content, and nothing is uploaded." : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "应用会把每个预设的估算大小与实际结果对比，并逐步修正估算。这里不包含视频名称、位置或内容，也不会上传任何数据。" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "アプリは各プリセットの見積もりサイズと実際の結果を比較し、見積もりを少しずつ補正します。動画の名前・場所・内容は含まれず、何もアップロードされません。" } } } },
-    "The compressed video could not be verified, so it was discarded. Your original video is untouched." : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "无法验证压缩后的视频，已将其丢弃。原视频未受影响。" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "圧縮した動画を検証できなかったため破棄しました。元の動画は変更されていません。" } } } },
-    "The device ran out of storage during compression. Free up space and try again." : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "压缩过程中设备存储空间用尽。请释放空间后重试。" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "圧縮中にストレージが不足しました。容量を空けてからもう一度お試しください。" } } } },
-    "The original video could not be downloaded. Check your connection and that the video is available in Photos, then try again." : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "无法下载原视频。请检查网络，并确认该视频可在“照片”中使用，然后重试。" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "元の動画をダウンロードできませんでした。接続と、写真に動画があることを確認してからもう一度お試しください。" } } } },
-    "The purchase could not be completed. You have not been charged." : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "无法完成购买，你未被扣费。" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "購入を完了できませんでした。請求は発生していません。" } } } },
-    "The result is aimed to be under this size, and may come out smaller." : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "结果会尽量控制在此大小以内，也可能更小。" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "結果はこのサイズ以下になるよう調整され、さらに小さくなることがあります。" } } } },
-    "The same settings are applied to every video." : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "所有视频使用相同的设置。" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "すべての動画に同じ設定が適用されます。" } } } },
-    "The selected video could not be opened." : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "无法打开所选视频。" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "選択した動画を開けませんでした。" } } } },
-    "The video could not be saved to Photos. Try Save to Files instead." : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "无法保存到“照片”。请改用“存储到文件”。" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "写真に保存できませんでした。「ファイルに保存」をお試しください。" } } } },
-    "This is too small for the video's length. Choose a larger size or trim the video." : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "对这个视频的时长来说太小了。请选择更大的大小，或裁剪视频。" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "この動画の長さに対してサイズが小さすぎます。大きいサイズを選ぶか、動画をトリミングしてください。" } } } },
-    "This preset may not make this video much smaller." : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "此预设可能无法让这个视频明显变小。" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "このプリセットでは、この動画があまり小さくならない可能性があります。" } } } },
-    "This video can't be compressed with the selected settings. Try another preset or another video." : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "无法用所选设置压缩这个视频。请尝试其他预设或其他视频。" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "選択した設定ではこの動画を圧縮できません。別のプリセットまたは別の動画をお試しください。" } } } },
-    "This video can't be made small enough for the chosen size. Choose a larger size or trim the video." : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "无法把这个视频压到所选大小。请选择更大的大小，或裁剪视频。" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "この動画は指定のサイズまで小さくできません。大きいサイズを選ぶか、動画をトリミングしてください。" } } } },
-    "This video didn't get smaller" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "这个视频没有变小" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "この動画は小さくなりませんでした" } } } },
-    "This video is already close to that size." : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "这个视频已经接近该大小。" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "この動画はすでにそのサイズに近いです。" } } } },
-    "Trim" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "裁剪" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "トリミング" } } } },
-    "Try Again" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "重试" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "再試行" } } } },
-    "Try Other Settings" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "尝试其他设置" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "別の設定を試す" } } } },
-    "Unlimited exports" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "无限次导出" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "書き出し無制限" } } } },
-    "Up to %@ · %@" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "最高 %@ · %@" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "最大 %@ · %@" } } } },
-    "Video %lld of %lld" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "第 %lld 个视频，共 %lld 个" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "動画 %lld / %lld" } } } },
-    "Video Compressor" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "视频压缩" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "動画圧縮" } } } },
-    "Video Compressor Pro" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "视频压缩 Pro" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "動画圧縮 Pro" } } } },
-    "You saved %@ (%@)" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "你节省了 %@（%@）" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "%@ 節約しました（%@）" } } } },
-    "You're Pro" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "你已是 Pro 用户" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "Pro をご利用中です" } } } },
-    "You've used today's free exports" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "今天的免费导出次数已用完" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "本日の無料書き出しを使い切りました" } } } }
+    "%@ · %@" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ · %@"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ · %@"
+          }
+        }
+      }
+    },
+    "%@ · %lld × %lld · %lld s" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ · %lld × %lld · %lld 秒"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ · %lld × %lld · %lld 秒"
+          }
+        }
+      }
+    },
+    "%@ → %@" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ → %@"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ → %@"
+          }
+        }
+      }
+    },
+    "%@ → %@ (×%@)" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ → %@（×%@）"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ → %@（×%@）"
+          }
+        }
+      }
+    },
+    "%lld of %lld" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld / %lld"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld / %lld"
+          }
+        }
+      }
+    },
+    "%lld of %lld videos compressed" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld / %lld 本の動画を圧縮しました"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已压缩 %lld / %lld 个视频"
+          }
+        }
+      }
+    },
+    "%lld videos" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld 本の動画"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld 个视频"
+          }
+        }
+      }
+    },
+    "About %@ · %@" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "約 %@ · %@"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "约 %@ · %@"
+          }
+        }
+      }
+    },
+    "After" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "圧縮後"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "压缩后"
+          }
+        }
+      }
+    },
+    "Audio" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "音声"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "音频"
+          }
+        }
+      }
+    },
+    "Balanced quality, up to 1280 × 720" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "バランス重視、最大 1280 × 720"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "画质均衡，最高 1280 × 720"
+          }
+        }
+      }
+    },
+    "Batch compression for up to 10 videos" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "最大10本の動画をまとめて圧縮"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "最多 10 个视频的批量压缩"
+          }
+        }
+      }
+    },
+    "Batch compression is part of Pro." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "一括圧縮は Pro の機能です。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "批量压缩是 Pro 功能。"
+          }
+        }
+      }
+    },
+    "Before" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "圧縮前"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "压缩前"
+          }
+        }
+      }
+    },
+    "Best quality in a smaller HEVC file, up to 1920 × 1080" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HEVC で小さく、高画質。最大 1920 × 1080"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "更小的 HEVC 文件，最佳画质，最高 1920 × 1080"
+          }
+        }
+      }
+    },
+    "Best value" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "お得"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "最划算"
+          }
+        }
+      }
+    },
+    "Billed monthly" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "月額課金"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "按月付费"
+          }
+        }
+      }
+    },
+    "Billed yearly" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "年額課金"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "按年付费"
+          }
+        }
+      }
+    },
+    "Cancel" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "キャンセル"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "取消"
+          }
+        }
+      }
+    },
+    "Choose a size" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "サイズを選ぶ"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "选择大小"
+          }
+        }
+      }
+    },
+    "Choose Different Videos" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "別の動画を選ぶ"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "重新选择视频"
+          }
+        }
+      }
+    },
+    "Choose from Files" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ファイルから選ぶ"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "从“文件”选择"
+          }
+        }
+      }
+    },
+    "Choose from Photos" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "写真から選ぶ"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "从“照片”选择"
+          }
+        }
+      }
+    },
+    "Choosing an exact size is part of Pro." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "サイズの指定は Pro の機能です。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "指定精确大小是 Pro 功能。"
+          }
+        }
+      }
+    },
+    "Close" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "閉じる"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "关闭"
+          }
+        }
+      }
+    },
+    "Compress" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "圧縮"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "压缩"
+          }
+        }
+      }
+    },
+    "Compress %lld Videos" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld 本の動画を圧縮"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "压缩 %lld 个视频"
+          }
+        }
+      }
+    },
+    "Compress many videos at once" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "複数の動画をまとめて圧縮"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "一次压缩多个视频"
+          }
+        }
+      }
+    },
+    "Compressed Video" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "圧縮した動画"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已压缩的视频"
+          }
+        }
+      }
+    },
+    "Compressing… %@" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "圧縮中… %@"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "正在压缩… %@"
+          }
+        }
+      }
+    },
+    "Compression always runs on your device. Subscriptions renew automatically until cancelled in your Apple ID settings." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "圧縮は常にお使いのデバイス上で行われます。サブスクリプションは、Apple ID の設定で解約するまで自動的に更新されます。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "压缩始终在你的设备上进行。订阅会自动续订，直至你在 Apple ID 设置中取消。"
+          }
+        }
+      }
+    },
+    "Compression failed unexpectedly. Your original video is untouched. Please try again." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "圧縮中に予期しないエラーが発生しました。元の動画は変更されていません。もう一度お試しください。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "压缩意外失败。原视频未受影响，请重试。"
+          }
+        }
+      }
+    },
+    "Compression isn't available for this video on this device." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このデバイスではこの動画を圧縮できません。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "此设备无法压缩这个视频。"
+          }
+        }
+      }
+    },
+    "Compression progress" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "圧縮の進捗"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "压缩进度"
+          }
+        }
+      }
+    },
+    "Compression was cancelled. Your original video is untouched." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "圧縮をキャンセルしました。元の動画は変更されていません。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "压缩已取消，原视频未受影响。"
+          }
+        }
+      }
+    },
+    "Compression was interrupted because the app left the foreground. Keep the app open and try again. Your original video is untouched." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アプリがバックグラウンドに移ったため、圧縮が中断されました。アプリを開いたままもう一度お試しください。元の動画は変更されていません。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "由于应用离开了前台，压缩被中断。请保持应用打开并重试。原视频未受影响。"
+          }
+        }
+      }
+    },
+    "Custom" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "カスタム"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "自定义"
+          }
+        }
+      }
+    },
+    "Done" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "完了"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "完成"
+          }
+        }
+      }
+    },
+    "Duration" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "長さ"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "时长"
+          }
+        }
+      }
+    },
+    "Email" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "メール"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "邮件"
+          }
+        }
+      }
+    },
+    "Email limit" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "メールの上限"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "邮件限制"
+          }
+        }
+      }
+    },
+    "End" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "終了"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "结束"
+          }
+        }
+      }
+    },
+    "Estimate Accuracy" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "見積もりの精度"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "估算准确度"
+          }
+        }
+      }
+    },
+    "Estimate Accuracy Data" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "見積もり精度のデータ"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "估算准确度数据"
+          }
+        }
+      }
+    },
+    "Expected quality:" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "想定画質："
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "预期画质："
+          }
+        }
+      }
+    },
+    "Failed" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "失敗"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "失败"
+          }
+        }
+      }
+    },
+    "Fair" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "普通"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "一般"
+          }
+        }
+      }
+    },
+    "Fine-tuning to fit your size…" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "指定サイズに合わせて微調整中…"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "正在微调以符合目标大小…"
+          }
+        }
+      }
+    },
+    "Fit each video under" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "各動画を次のサイズ以下に"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "每个视频不超过"
+          }
+        }
+      }
+    },
+    "Fit under" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "次のサイズ以下に"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "压缩到不超过"
+          }
+        }
+      }
+    },
+    "Fit under any size, like 25 MB for email" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "メール用の 25 MB など、好きなサイズに圧縮"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "压缩到任意大小，例如邮件的 25 MB"
+          }
+        }
+      }
+    },
+    "Fit videos to any size" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "動画を好きなサイズに"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "把视频压到任意大小"
+          }
+        }
+      }
+    },
+    "Format" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "形式"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "格式"
+          }
+        }
+      }
+    },
+    "Free exports left today: %lld of %lld" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "本日の無料書き出し残り：%lld / %lld"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "今日剩余免费导出次数：%lld / %lld"
+          }
+        }
+      }
+    },
+    "Free exports reset tomorrow. Go Pro for unlimited exports." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "無料の回数は明日リセットされます。Pro なら無制限に書き出せます。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "免费次数明天重置。升级 Pro 可无限次导出。"
+          }
+        }
+      }
+    },
+    "Go Pro" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pro にする"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "升级 Pro"
+          }
+        }
+      }
+    },
+    "Good" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "良好"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "优"
+          }
+        }
+      }
+    },
+    "HDR is kept when using Target size; presets may convert HDR to standard dynamic range." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "「目標サイズ」では HDR が維持されます。プリセットでは HDR が標準ダイナミックレンジに変換される場合があります。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "使用“目标大小”会保留 HDR；预设可能会把 HDR 转为标准动态范围。"
+          }
+        }
+      }
+    },
+    "If the video is stored in iCloud, it is being downloaded first." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "動画が iCloud にある場合は、先にダウンロードされます。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "如果视频存储在 iCloud 中，会先下载。"
+          }
+        }
+      }
+    },
+    "Included" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "あり"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "包含"
+          }
+        }
+      }
+    },
+    "It was already efficiently compressed. Keep the original or try a smaller preset." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "すでに十分に圧縮されています。元の動画を保管するか、より小さいプリセットをお試しください。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "它已被高效压缩过。可保留原视频，或尝试更小的预设。"
+          }
+        }
+      }
+    },
+    "Keep the app open until compression finishes. Longer videos take more time and battery." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "圧縮が終わるまでアプリを開いたままにしてください。長い動画ほど時間とバッテリーを消費します。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "压缩完成前请保持应用打开。视频越长，耗时和耗电越多。"
+          }
+        }
+      }
+    },
+    "Length: %@" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "長さ：%@"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "时长：%@"
+          }
+        }
+      }
+    },
+    "Low" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "低"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "低"
+          }
+        }
+      }
+    },
+    "Manage Subscription" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "サブスクリプションを管理"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "管理订阅"
+          }
+        }
+      }
+    },
+    "MB" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "MB"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "MB"
+          }
+        }
+      }
+    },
+    "Messaging" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "メッセージ"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "聊天"
+          }
+        }
+      }
+    },
+    "Mode" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "モード"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "模式"
+          }
+        }
+      }
+    },
+    "More" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "その他"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "更多"
+          }
+        }
+      }
+    },
+    "No exports recorded yet." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "まだ記録がありません。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "暂无导出记录。"
+          }
+        }
+      }
+    },
+    "No previous purchases were found." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "以前の購入は見つかりませんでした。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未找到以前的购买记录。"
+          }
+        }
+      }
+    },
+    "None" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "なし"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "无"
+          }
+        }
+      }
+    },
+    "Not enough free storage. About %@ is needed but only %@ is available. Free up space and try again." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "空き容量が足りません。約 %@ 必要ですが、空きは %@ のみです。容量を空けてからもう一度お試しください。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "存储空间不足。大约需要 %@，但只剩 %@。请释放空间后重试。"
+          }
+        }
+      }
+    },
+    "Not processed" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未処理"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未处理"
+          }
+        }
+      }
+    },
+    "OK" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "OK"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "好"
+          }
+        }
+      }
+    },
+    "One-time purchase" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "買い切り"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "一次性购买"
+          }
+        }
+      }
+    },
+    "Open Settings" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "設定を開く"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "打开设置"
+          }
+        }
+      }
+    },
+    "Original" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "元の動画"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "原视频"
+          }
+        }
+      }
+    },
+    "Photos access is needed to save the video. Allow “Add Photos Only” access in Settings, or use Save to Files instead." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "動画を保存するには「写真」へのアクセスが必要です。設定で「写真の追加のみ」を許可するか、「ファイルに保存」をお使いください。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "保存视频需要“照片”权限。请在设置中允许“仅添加照片”，或改用“存储到文件”。"
+          }
+        }
+      }
+    },
+    "Pick a video, choose a size, and share it. Compression happens on your device, and your video is never uploaded." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "動画を選び、サイズを決めて、共有するだけ。圧縮はデバイス上で行われ、動画がアップロードされることはありません。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "选择视频，选好大小，然后分享。压缩在你的设备上完成，视频不会被上传。"
+          }
+        }
+      }
+    },
+    "Preparing video…" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "動画を準備中…"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "正在准备视频…"
+          }
+        }
+      }
+    },
+    "Presets" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プリセット"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "预设"
+          }
+        }
+      }
+    },
+    "Preview of the selected video" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "選択した動画のプレビュー"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "所选视频的预览"
+          }
+        }
+      }
+    },
+    "Prices couldn't be loaded. Check your connection and try again." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "価格を読み込めませんでした。接続を確認してもう一度お試しください。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "无法加载价格。请检查网络后重试。"
+          }
+        }
+      }
+    },
+    "Pro" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pro"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pro"
+          }
+        }
+      }
+    },
+    "Purchases could not be restored. Please try again." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "購入を復元できませんでした。もう一度お試しください。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "无法恢复购买，请重试。"
+          }
+        }
+      }
+    },
+    "Recent exports" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "最近の書き出し"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "最近的导出"
+          }
+        }
+      }
+    },
+    "Reset" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "リセット"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "重置"
+          }
+        }
+      }
+    },
+    "Reset Estimate Corrections" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "見積もり補正をリセット"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "重置估算修正"
+          }
+        }
+      }
+    },
+    "Resolution" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "解像度"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "分辨率"
+          }
+        }
+      }
+    },
+    "Restore Purchases" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "購入を復元"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "恢复购买"
+          }
+        }
+      }
+    },
+    "Save to Files" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ファイルに保存"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "存储到“文件”"
+          }
+        }
+      }
+    },
+    "Save to Photos" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "写真に保存"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "保存到“照片”"
+          }
+        }
+      }
+    },
+    "Saved to Files" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ファイルに保存しました"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已存储到“文件”"
+          }
+        }
+      }
+    },
+    "Saved to Photos" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "写真に保存しました"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已保存到“照片”"
+          }
+        }
+      }
+    },
+    "Select several videos to compress them in one batch (Pro)." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "複数の動画を選ぶと、まとめて圧縮できます（Pro）。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "一次选择多个视频即可批量压缩（Pro）。"
+          }
+        }
+      }
+    },
+    "Share" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "共有"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "分享"
+          }
+        }
+      }
+    },
+    "Share Data" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "データを共有"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "分享数据"
+          }
+        }
+      }
+    },
+    "Shrink a video" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "動画を小さくする"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "压缩视频"
+          }
+        }
+      }
+    },
+    "Size" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "サイズ"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "大小"
+          }
+        }
+      }
+    },
+    "Sizes are estimates. The actual file depends on the video's content. Compression runs on this device and never uploads your video." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "サイズは目安です。実際のファイルサイズは動画の内容によって変わります。圧縮はこのデバイス上で行われ、動画はアップロードされません。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "大小仅为估算，实际文件取决于视频内容。压缩在此设备上进行，不会上传你的视频。"
+          }
+        }
+      }
+    },
+    "Small and sharp enough for chats, up to 960 × 540" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "チャット向けに小さくて見やすい、最大 960 × 540"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "适合聊天，小而清晰，最高 960 × 540"
+          }
+        }
+      }
+    },
+    "Smallest file, up to 640 × 480" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "最小サイズ、最大 640 × 480"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "文件最小，最高 640 × 480"
+          }
+        }
+      }
+    },
+    "Something went wrong" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "問題が発生しました"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "出错了"
+          }
+        }
+      }
+    },
+    "Start" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "開始"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "开始"
+          }
+        }
+      }
+    },
+    "Target size" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "目標サイズ"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "目标大小"
+          }
+        }
+      }
+    },
+    "Thank you for supporting Video Compressor." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "動画圧縮をご支援いただきありがとうございます。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "感谢你支持视频压缩。"
+          }
+        }
+      }
+    },
+    "The app compares each preset's estimated size with the real result and gradually corrects its estimates. Nothing here includes video names, locations, or content, and nothing is uploaded." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アプリは各プリセットの見積もりサイズと実際の結果を比較し、見積もりを少しずつ補正します。動画の名前・場所・内容は含まれず、何もアップロードされません。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "应用会把每个预设的估算大小与实际结果对比，并逐步修正估算。这里不包含视频名称、位置或内容，也不会上传任何数据。"
+          }
+        }
+      }
+    },
+    "The compressed video could not be verified, so it was discarded. Your original video is untouched." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "圧縮した動画を検証できなかったため破棄しました。元の動画は変更されていません。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "无法验证压缩后的视频，已将其丢弃。原视频未受影响。"
+          }
+        }
+      }
+    },
+    "The device ran out of storage during compression. Free up space and try again." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "圧縮中にストレージが不足しました。容量を空けてからもう一度お試しください。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "压缩过程中设备存储空间用尽。请释放空间后重试。"
+          }
+        }
+      }
+    },
+    "The original video could not be downloaded. Check your connection and that the video is available in Photos, then try again." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "元の動画をダウンロードできませんでした。接続と、写真に動画があることを確認してからもう一度お試しください。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "无法下载原视频。请检查网络，并确认该视频可在“照片”中使用，然后重试。"
+          }
+        }
+      }
+    },
+    "The purchase could not be completed. You have not been charged." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "購入を完了できませんでした。請求は発生していません。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "无法完成购买，你未被扣费。"
+          }
+        }
+      }
+    },
+    "The result is aimed to be under this size, and may come out smaller." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "結果はこのサイズ以下になるよう調整され、さらに小さくなることがあります。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "结果会尽量控制在此大小以内，也可能更小。"
+          }
+        }
+      }
+    },
+    "The same settings are applied to every video." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "すべての動画に同じ設定が適用されます。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "所有视频使用相同的设置。"
+          }
+        }
+      }
+    },
+    "The selected video could not be opened." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "選択した動画を開けませんでした。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "无法打开所选视频。"
+          }
+        }
+      }
+    },
+    "The video could not be saved to Photos. Try Save to Files instead." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "写真に保存できませんでした。「ファイルに保存」をお試しください。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "无法保存到“照片”。请改用“存储到文件”。"
+          }
+        }
+      }
+    },
+    "This is too small for the video's length. Choose a larger size or trim the video." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "この動画の長さに対してサイズが小さすぎます。大きいサイズを選ぶか、動画をトリミングしてください。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "对这个视频的时长来说太小了。请选择更大的大小，或裁剪视频。"
+          }
+        }
+      }
+    },
+    "This preset may not make this video much smaller." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このプリセットでは、この動画があまり小さくならない可能性があります。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "此预设可能无法让这个视频明显变小。"
+          }
+        }
+      }
+    },
+    "This video can't be compressed with the selected settings. Try another preset or another video." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "選択した設定ではこの動画を圧縮できません。別のプリセットまたは別の動画をお試しください。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "无法用所选设置压缩这个视频。请尝试其他预设或其他视频。"
+          }
+        }
+      }
+    },
+    "This video can't be made small enough for the chosen size. Choose a larger size or trim the video." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "この動画は指定のサイズまで小さくできません。大きいサイズを選ぶか、動画をトリミングしてください。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "无法把这个视频压到所选大小。请选择更大的大小，或裁剪视频。"
+          }
+        }
+      }
+    },
+    "This video didn't get smaller" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "この動画は小さくなりませんでした"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "这个视频没有变小"
+          }
+        }
+      }
+    },
+    "This video is already close to that size." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "この動画はすでにそのサイズに近いです。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "这个视频已经接近该大小。"
+          }
+        }
+      }
+    },
+    "Trim" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "トリミング"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "裁剪"
+          }
+        }
+      }
+    },
+    "Try Again" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "再試行"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "重试"
+          }
+        }
+      }
+    },
+    "Try Other Settings" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "別の設定を試す"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "尝试其他设置"
+          }
+        }
+      }
+    },
+    "Unlimited exports" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "書き出し無制限"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "无限次导出"
+          }
+        }
+      }
+    },
+    "Up to %@ · %@" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "最大 %@ · %@"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "最高 %@ · %@"
+          }
+        }
+      }
+    },
+    "Video %lld of %lld" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "動画 %lld / %lld"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "第 %lld 个视频，共 %lld 个"
+          }
+        }
+      }
+    },
+    "Video Compressor" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "動画圧縮"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "视频压缩"
+          }
+        }
+      }
+    },
+    "Video Compressor Pro" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "動画圧縮 Pro"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "视频压缩 Pro"
+          }
+        }
+      }
+    },
+    "You saved %@ (%@)" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ 節約しました（%@）"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "你节省了 %@（%@）"
+          }
+        }
+      }
+    },
+    "You're Pro" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pro をご利用中です"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "你已是 Pro 用户"
+          }
+        }
+      }
+    },
+    "You've used today's free exports" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "本日の無料書き出しを使い切りました"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "今天的免费导出次数已用完"
+          }
+        }
+      }
+    },
+    "About" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "关于"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "情報"
+          }
+        }
+      }
+    },
+    "Copy Email Address" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "复制邮箱地址"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "メールアドレスをコピー"
+          }
+        }
+      }
+    },
+    "Feedback opens a prefilled email. It includes your device model, iOS version, and app version, never your videos." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "“发送反馈”会打开一封已填好内容的邮件，包含设备型号、iOS 版本和应用版本，绝不包含你的视频。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "フィードバックは入力済みのメールを開きます。機種名、iOS のバージョン、アプリのバージョンが含まれ、動画は含まれません。"
+          }
+        }
+      }
+    },
+    "Help & Support" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "帮助与支持"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ヘルプとサポート"
+          }
+        }
+      }
+    },
+    "Include estimate accuracy data" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "包含估算准确度数据"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "見積もり精度のデータを含める"
+          }
+        }
+      }
+    },
+    "Legal" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "法律信息"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "法的情報"
+          }
+        }
+      }
+    },
+    "No Mail App Available" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "没有可用的邮件应用"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "メールアプリを利用できません"
+          }
+        }
+      }
+    },
+    "No account, no ads, no tracking, and no analytics." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "无需账号，没有广告、跟踪和数据分析。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アカウント不要。広告、トラッキング、解析はありません。"
+          }
+        }
+      }
+    },
+    "Please describe the problem or idea above this line." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "请在此行上方描述问题或建议。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "この行より上に、問題やご要望をご記入ください。"
+          }
+        }
+      }
+    },
+    "Privacy" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "隐私"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プライバシー"
+          }
+        }
+      }
+    },
+    "Privacy Policy" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "隐私政策"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プライバシーポリシー"
+          }
+        }
+      }
+    },
+    "Purchases restored." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "购买已恢复。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "購入を復元しました。"
+          }
+        }
+      }
+    },
+    "Send Feedback" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "发送反馈"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "フィードバックを送信"
+          }
+        }
+      }
+    },
+    "Settings" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "设置"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "設定"
+          }
+        }
+      }
+    },
+    "Support" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "支持"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "サポート"
+          }
+        }
+      }
+    },
+    "Terms of Use" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "使用条款"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "利用規約"
+          }
+        }
+      }
+    },
+    "Version" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "版本"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "バージョン"
+          }
+        }
+      }
+    },
+    "Videos are processed on this device. Temporary copies are deleted when you finish, and Photos access is requested only when you save a result." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "视频在此设备上处理。完成后会删除临时副本，只有在你保存结果时才会请求“照片”权限。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "動画はこのデバイス上で処理されます。一時コピーは完了時に削除され、写真へのアクセスは結果を保存するときだけ求められます。"
+          }
+        }
+      }
+    },
+    "Write to %@ from any mail app." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "请用任意邮件应用写信至 %@。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "お使いのメールアプリから %@ 宛にご連絡ください。"
+          }
+        }
+      }
+    },
+    "Your videos never leave this device." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "你的视频不会离开此设备。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "動画がこのデバイスの外に出ることはありません。"
+          }
+        }
+      }
+    }
   },
   "version" : "1.0"
 }

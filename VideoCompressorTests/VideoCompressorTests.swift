@@ -207,6 +207,25 @@ final class CalibrationAndEntitlementTests: XCTestCase {
     }
 }
 
+final class FeedbackTests: XCTestCase {
+    func testMailURLTargetsSupportAddressAndExcludesEstimateDataWhenOff() throws {
+        let store = CalibrationStore(defaults: UserDefaults(suiteName: "test-\(UUID().uuidString)")!)
+        let url = try XCTUnwrap(FeedbackComposer.mailURL(includeEstimateData: false, calibration: store))
+        let components = try XCTUnwrap(URLComponents(url: url, resolvingAgainstBaseURL: false))
+        XCTAssertEqual(components.scheme, "mailto")
+        XCTAssertEqual(components.path, AppLinks.supportEmail)
+        let body = components.queryItems?.first { $0.name == "body" }?.value ?? ""
+        XCTAssertTrue(body.contains("Device: "))
+        XCTAssertFalse(body.contains("Estimate data"))
+    }
+
+    func testSitePagesAreHTTPS() {
+        XCTAssertEqual(AppLinks.privacyPolicy.scheme, "https")
+        XCTAssertTrue(AppLinks.privacyPolicy.absoluteString.hasSuffix("privacy/"))
+        XCTAssertEqual(AppLinks.supportPage.scheme, "https")
+    }
+}
+
 /// Writes a short noisy H.264 clip so the encoder has real work to do.
 enum SyntheticVideo {
     static func write(to url: URL, size: CGSize, seconds: Int, fps: Int = 30) async throws {

@@ -1,8 +1,66 @@
 {
   "sourceLanguage" : "en",
   "strings" : {
-    "CFBundleDisplayName" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "视频压缩" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "動画圧縮" } } } },
-    "NSPhotoLibraryAddUsageDescription" : { "localizations" : { "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "仅当你点按“保存到‘照片’”时，视频压缩才会把压缩后的视频保存到“照片”。" } }, "ja" : { "stringUnit" : { "state" : "translated", "value" : "「写真に保存」をタップしたときだけ、圧縮した動画を写真に保存します。" } } } }
+    "CFBundleDisplayName" : {
+      "comment" : "Bundle display name",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Video Compressor"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "動画圧縮"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "视频压缩"
+          }
+        }
+      }
+    },
+    "CFBundleName" : {
+      "comment" : "Bundle name",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "VideoCompressor"
+          }
+        }
+      }
+    },
+    "NSPhotoLibraryAddUsageDescription" : {
+      "comment" : "Privacy - Photo Library Additions Usage Description",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Video Compressor saves your compressed video to Photos only when you tap Save to Photos."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "「写真に保存」をタップしたときだけ、圧縮した動画を写真に保存します。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "仅当你点按“保存到‘照片’”时，视频压缩才会把压缩后的视频保存到“照片”。"
+          }
+        }
+      }
+    }
   },
   "version" : "1.0"
 }

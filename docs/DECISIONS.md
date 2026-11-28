@@ -32,6 +32,14 @@
 
 **Consequences:** Target-size thresholds (`minimumBitsPerPixel`) and HDR (HEVC Main10 passthrough) are only verified on SDR clips in the simulator; tune on real devices. Prices, limits, and product IDs are hypotheses to test. `SizeEstimator` now self-calibrates per preset from recent real exports (median ratio, ≥2 samples) and stores only coarse numbers locally.
 
+## 2026-11-28 — v0.3: feedback, legal links, static site
+
+**Decision:** Feedback is a prefilled `mailto:` (device model, iOS/app version, optional last 10 estimate samples) rather than an in-app form or backend. Terms of Use link to Apple's standard EULA. Support and privacy pages live in `site/` and are published by a GitHub Actions Pages workflow, so planning docs in `docs/` are not published.
+
+**Reason:** No server, no extra data collection, and the pages satisfy App Store Connect's required privacy-policy and support URLs.
+
+**Consequences:** Devices without a configured mail app get a copy-address fallback. The privacy policy must be updated if analytics or any network use is added.
+
 ## 2026-11-26 — Treat business metrics as hypotheses
 
 **Decision:** The cited keyword volumes, competitor estimates, and $10k MRR target are planning inputs, not guarantees.

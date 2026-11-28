@@ -3,7 +3,7 @@ import SwiftUI
 struct RootView: View {
     @Bindable var viewModel: CompressionViewModel
     @Environment(\.scenePhase) private var scenePhase
-    @State private var showsDiagnostics = false
+    @State private var showsSettings = false
 
     var body: some View {
         NavigationStack {
@@ -25,12 +25,12 @@ struct RootView: View {
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
                 ToolbarItem(placement: .topBarLeading) {
-                    Menu {
-                        Button("Estimate Accuracy Data", systemImage: "chart.bar") { showsDiagnostics = true }
+                    Button {
+                        showsSettings = true
                     } label: {
-                        Image(systemName: "ellipsis.circle")
+                        Image(systemName: "gearshape")
                     }
-                    .accessibilityLabel("More")
+                    .accessibilityLabel("Settings")
                 }
                 ToolbarItem(placement: .topBarTrailing) {
                     Button {
@@ -51,8 +51,8 @@ struct RootView: View {
         .sheet(item: $viewModel.paywallReason, onDismiss: viewModel.paywallDismissed) { reason in
             PaywallView(reason: reason, entitlements: viewModel.entitlements)
         }
-        .sheet(isPresented: $showsDiagnostics) {
-            DiagnosticsView(store: viewModel.calibration)
+        .sheet(isPresented: $showsSettings) {
+            SettingsView(entitlements: viewModel.entitlements, calibration: viewModel.calibration)
         }
         .alert(
             "Something went wrong",

@@ -13,6 +13,8 @@ v0.2 builds on the first vertical slice (import → inspect → preset → compr
 - **Localization**: English, Simplified Chinese, Japanese (String Catalogs in `VideoCompressor/Resources`).
 - **Polish**: interruption detection with a clear message, background-time assertion, Dynamic Type–friendly layouts, and self-calibrating size estimates (menu → Estimate Accuracy Data).
 
+v0.3 adds a **Settings** screen (privacy summary, Send Feedback email with device/app info, help, Restore/Manage subscription, version), Terms/Privacy links on the paywall, and a static support + privacy site in [site/](site) (English, Japanese, Chinese) deployed to GitHub Pages by [.github/workflows/pages.yml](.github/workflows/pages.yml). In the repo's Settings → Pages, set Source to **GitHub Actions**; the app links to `https://skylinesage.github.io/VideoCompressor/`.
+
 Not yet done: real-device tuning of the size model and target-size quality thresholds, HDR verification on device, App Store assets, in-app feedback.
 
 ## Build

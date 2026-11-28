@@ -27,6 +27,11 @@ struct PaywallView: View {
                         .font(.caption)
                         .foregroundStyle(.secondary)
                         .multilineTextAlignment(.center)
+                    HStack(spacing: 16) {
+                        Link("Terms of Use", destination: AppLinks.termsOfUse)
+                        Link("Privacy Policy", destination: AppLinks.privacyPolicy)
+                    }
+                    .font(.footnote)
                 }
                 .padding()
                 .frame(maxWidth: 520)
